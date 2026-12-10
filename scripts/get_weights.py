@@ -1,3 +1,5 @@
+#!usr/bin/env python3
+
 import torch
 from safetensors.torch import save_file
 import urllib.request
