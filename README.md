@@ -37,6 +37,13 @@ python3 ./scripts/get_weights.py
 ```bash
 cargo run --example stable-diffusion --features clap -- --prompt "A rusty robot holding a fire torch."
 ```
+# If the first example crashes or get's terminated then run the lighter version below
+
+```bash
+cargo run --release --example stable-diffusion --features clap -- \
+  --prompt "A rusty robot holding a fire torch." --cpu all \
+  --height 512 --width 512 --n-steps 15 --sliced-attention-size 1
+```
 
 The final image is named `sd_final.png` by default.
 The default scheduler is the Denoising Diffusion Implicit Model scheduler (DDIM). The
